@@ -1,0 +1,128 @@
+{
+  "id": "su",
+  "title": "Su İle İlgili Atasözleri ve Deyimler",
+  "subtitle": "Suyun yaşamın devamlılığı, tasarruf ve ekolojik denge açısından taşıdığı anlamlar.",
+  "items": [
+    {
+      "no": 1,
+      "soz": "Damlaya damlaya göl olur.",
+      "tur": "Atasözü",
+      "geleneksel_anlam": "Azar azar olagelen şeyler birikerek önemli bir niceliğe ulaşacağı için küçümsenmemelidir. (Li, 2019)",
+      "cevre_etigi": "Su tasarrufu için güçlü bir benzetme sunmaktadır. Bir kişinin suyu tasarruflu kullanması ve boşa harcamaması tek başına sınırlı görünse de aslında toplumsal ölçekte bir etki sağlayabileceği şeklinde çıkarım yapılabilir. Bize kaynak tüketimini azaltmanın önemi yönünde bir görüş sağlayabilir."
+    },
+    {
+      "no": 2,
+      "soz": "Su akarken testiyi doldurmalı.",
+      "tur": "Atasözü",
+      "geleneksel_anlam": "İnsan, ele geçen fırsatları zamanında değerlendirmesini bilmelidir. (Millî Eğitim Bakanlığı, t.y., s. 19)",
+      "cevre_etigi": "Bu sözden, kaynağın bol olduğu dönemlerde dahi kaynakları bilinçli bir şekilde ve israf etmeden kullanmamız gerektiği çıkarımı yapılabilir. Mevcut kaynaklarımız bol olsa bile gelecek kuşakları gözeterek kullanmamız gerekir."
+    },
+    {
+      "no": 3,
+      "soz": "Su akar yatağını bulur.",
+      "tur": "Atasözü",
+      "geleneksel_anlam": "Her şeyin doğal bir akışı olduğunu, bu hayat akışının elbet bir gün kendi yolunu bulacağını su kavramı üzerinden anlatır. (Aydın, 2024, s. 12)",
+      "cevre_etigi": "Bu sözü çevre eğitimi açısından değerlendirirsek akarsu yataklarına yerleşim yapılmaması gerektiği gibi bir çıkarım yapabiliriz. Suyun doğal akışının korunması gerektiğini anlayabiliriz."
+    },
+    {
+      "no": 4,
+      "soz": "Taşıma su ile değirmen dönmez.",
+      "tur": "Atasözü",
+      "geleneksel_anlam": "\"İşi yapacak olanda yeteri kadar güç bulunmadıkça başkalarının küçük katkılarıyla sürekli ve büyük bir iş yürütülemez.\" anlamında kullanılan bir sözdür. (Türk Dil Kurumu [TDK], t.y.)",
+      "cevre_etigi": "Bu söz ile çevresel sorunların giderilmesinde aslında geçici çözümlerin etkili olmayacağı çıkarımını yapabiliriz. Toplumun birlik olup kalıcı olabilecek çözümler üretmesinin gerekliliği düşünülebilir."
+    },
+    {
+      "no": 5,
+      "soz": "Su içene yılan bile dokunmaz.",
+      "tur": "Atasözü",
+      "geleneksel_anlam": "Su içen kimseye dokunulmamalıdır; düşman olsa bile. (Biray, 2013, s. 108)",
+      "cevre_etigi": "Bu söz ile suyun aslında canlı yaşamı için ne kadar değerli olduğu anlaşılabilir. Çevresel açıdan suyun canlıların yaşam kaynağı olduğu ve suyun korunması gerektiği yönünde çıkarım yapılabilir."
+    },
+    {
+      "no": 6,
+      "soz": "Su uyur, düşman uyumaz.",
+      "tur": "Atasözü",
+      "geleneksel_anlam": "\"Düşmana karşı her zaman uyanık davranmak gerekir.\" anlamında kullanılan bir sözdür. (Türk Dil Kurumu, t.y.)",
+      "cevre_etigi": "Bu söz ile doğrudan suyun korunması amaçlanmasa da çevresel sorumluluğun koruma çabasını devam ettirmeyi ve yalnızca sorun olduğunda değil, her zaman önleyici biçimde izleme yapmayı kapsadığı gibi çıkarımlar yapılabilir."
+    },
+    {
+      "no": 7,
+      "soz": "Bir gün su içeceğin çeşmeyi (suyu) bulandırma.",
+      "tur": "Atasözü",
+      "geleneksel_anlam": "İleride kendisinin de yararlanacağı bir kaynağa zarar vermemek gerektiğini anlatır. (T.C. Tarım ve Orman Bakanlığı, t.y.)",
+      "cevre_etigi": "Bu sözle içme suyu kaynaklarının kirletilmeden korunması gerektiği yorumlanabilir. Söz, gelecek nesillere karşı suyu koruma bilinci verilmesinin önemi bakımından açıklanabilir."
+    },
+    {
+      "no": 8,
+      "soz": "Akan su yosun tutmaz.",
+      "tur": "Atasözü",
+      "geleneksel_anlam": "Sürekli çalışan ve hareket hâlinde olan kişi kendini geliştirir; tembel kalmaz ve iş yapma becerisini artırır. (Girmen, 2013)",
+      "cevre_etigi": "Bu sözle akarsuların sürekli temiz ve kirlerden arındırılmış olması gerektiği yorumlanabilir. Akarsularımızın sorunsuz akabilmesi adına gözlemler yapılabilir."
+    },
+    {
+      "no": 9,
+      "soz": "Temiz su akar, durgun su kokar.",
+      "tur": "Atasözü",
+      "geleneksel_anlam": "Akan suyun pisliği süpürüp götüreceği ve bu yüzden daima temizlik getireceği anlatılır. Ancak durgun suyun pisliği tutup kokacağı ve bataklık hâline geleceği ifade edilir. (Aydın & Sevinç, 2018, s. 59)",
+      "cevre_etigi": "Bilimsel olarak durgun suların kirli, her akan suyun ise temiz olduğu söylenemese de çevresel yorumda su kalitesinin görünüş ve ölçümle sağlanabileceği çıkarılabilir. Böylece kültürel bilgi ile bilimsel kanıtın birlikte değerlendirilmesi sağlanır."
+    },
+    {
+      "no": 10,
+      "soz": "Su damlası, altın tanesi.",
+      "tur": "Atasözü olarak aktarılmıştır.",
+      "geleneksel_anlam": "Su damlasının altın kadar değerli olduğu, suyun yaşam için vazgeçilmezliği ve korunması gerektiği anlatılmaktadır. (Gülüm, 2009, s. 56)",
+      "cevre_etigi": "Bu söz ile suyun değeri daha anlamlı aktarılmıştır. Suyun bir damlasının bile ne kadar önemli olduğu vurgulanmıştır. Çevre etiği açısından su kaynaklarının bilinçli kullanılması gerektiğini anlatabilir."
+    },
+    {
+      "no": 11,
+      "soz": "Suyu bulandırmak.",
+      "tur": "Deyim",
+      "geleneksel_anlam": "İyi, olumlu, yolunda giden bir işi art niyetle karıştırmak. (İSEV, t.y., s. 343)",
+      "cevre_etigi": "Mecazi bir deyim olduğu için doğrudan suyun korunmasından bahsetmez ancak su kirliliği konusunda dil farkındalığı oluşturabilir."
+    },
+    {
+      "no": 12,
+      "soz": "Suya sabuna dokunmamak.",
+      "tur": "Deyim",
+      "geleneksel_anlam": "Bir kimseyi rahatsız etmeyecek, hiçbir sorun yaratmayacak bir yol izlemek, kendine zarar gelmeyecek biçimde davranmak. (İSEV, t.y., s. 343)",
+      "cevre_etigi": "Bu deyimi suyla doğrudan ilişkilendiremesek de anlamı bakımından çevre sorunları karşısında sorumluluktan kaçmak gibi davranışların uygunsuzluğunun tartışılması açısından değerlendirilebilir. Bireylerin sadece izleyici kalması, çevre sorunlarında gelişmeleri zorlaştırabilir."
+    },
+    {
+      "no": 13,
+      "soz": "Suyun başını tutmak.",
+      "tur": "Deyim",
+      "geleneksel_anlam": "En çok yarar sağlanacak yer. Bir iş için en önemli, işin en son kendisinde bitecek kişi demektir. (TDH Türk Dünyası Ortak Sözlüğü, t.y.)",
+      "cevre_etigi": "Bu deyim, su kaynaklarının hangi koşullarda ve kimler tarafından yönetildiğini düşünmeye itebilir. Çevre etiğinde temiz su adil bir şekilde erişime açılmalı, kaynaklar ortak yarar gözetilerek kullanılmalıdır. Bu deyime çağdaş bir yorum getirilebilir."
+    },
+    {
+      "no": 14,
+      "soz": "Ağaçlı obayı sel almaz.",
+      "tur": "Atasözü",
+      "geleneksel_anlam": "Bu atasözü, ağaçların ve bitki örtüsünün doğal afetlere karşı koruyucu önemini vurgular. (Bozyurt & Koca, 2011)",
+      "cevre_etigi": "Bu sözle ormanların doğal afetlerin etkilerini azaltmaktaki rolüne değinilmiştir. Bu gibi sebeplerden ağaçların korunması ve ormansızlaştırma faaliyetlerine karşı çıkılması gerekmektedir."
+    },
+    {
+      "no": 15,
+      "soz": "Susuz yer, kısır mal.",
+      "tur": "Atasözü",
+      "geleneksel_anlam": "Suyun bulunmadığı veya yeterince ulaşmadığı yerlerde tarımsal üretimin ve verimin azalacağını ifade eder. (Aydın & Sevinç, 2018, s. 60)",
+      "cevre_etigi": "Bu söz, canlıların yaşamında ve tarımsal üretimde su kaynaklarının taşıdığı önemi ortaya koymaktadır. Çevre etiği açısından değerlendirirsek su kaynaklarının korunması ve kirletilmemesi gerektiği gibi düşüncelerle bağdaşabilir."
+    }
+  ],
+  "kaynakca": [
+    "Aydın, H. N. (2024). İlhan Berk şiirinde su kavramı ve kavram alanı [Yüksek lisans tezi, İstanbul Kültür Üniversitesi]. İstanbul Kültür Üniversitesi Açık Erişim Sistemi. https://openaccess.iku.edu.tr/bitstreams/e0b02705-32ba-40f6-9c95-fa1fff87a8f1/download",
+    "Aydın, Y., & Sevinç, Ö. S. (2018). Suyla ilgili atasözlerinde çevre-doğa ve çevre eğitimine yönelik bilgelik unsurları. Ihlara Journal of Educational Research, 3(1).",
+    "Anadolu’da Su Medeniyeti. (2015). Geleneksel Türk sanatında ve edebiyatımızda su. Ankara Su ve Kanalizasyon İdaresi Genel Müdürlüğü.",
+    "Biray, N. (2013). Terim dünyamızda yılan: Kavram, anlam ve yapı bakımından. Avrasya Terim Dergisi, 1(2), 95–113.",
+    "Bozyurt, O., & Koca, N. (2011). Başlıca coğrafi içerikli atasözleri ve bunların millî kültür açısından analizi. Afyon Kocatepe Üniversitesi Sosyal Bilimler Dergisi, 13(1), 89–100.",
+    "Girmen, P. (2013). Türkçe eğitiminde atasözleri ve değer eğitimi. Değerler Eğitimi Dergisi, 11(25), 117–142. https://izlik.org/JA96BW62JX",
+    "Gülüm, K. (2009). Coğrafya öğretiminde kullanılabilecek doğa için söylenmiş Türk ve Türkmen atasözleri üzerine bir araştırma. Mehmet Akif Ersoy Üniversitesi Sosyal Bilimler Enstitüsü Dergisi, 1, 51–58. https://doi.org/10.20875/sb.63167",
+    "İstanbul Eğitim ve Sosyal Yardımlaşma Vakfı. (t.y.). Deyimler sözlüğü. https://www.isev.org.tr/wp-content/uploads/2015/12/deyimler_isev.pdf",
+    "Karakuş, U., & Keçe, M. (2012). Türk atasözlerinde doğal çevre algısı ve çevre eğitimi açısından önemi. Zeitschrift für die Welt der Türken / Journal of World of Turks, 4(3), 131–145.",
+    "Li, Y.-S. (2019). The proverb of tama tama köl bolur in modern Turkic languages. Türk Dili ve Edebiyatı Dergisi, 59(2), 363–377. https://doi.org/10.26650/TUDED2019-0103",
+    "Millî Eğitim Bakanlığı. (t.y.). Harezmi Eğitim Dergisi. https://beylikduzutokimehmetakifersoy.meb.k12.tr/meb_iys_dosyalar/34/37/750442/dosyalar/2020_04/09163517_Harezmi_E_Dergi.pdf",
+    "T.C. Tarım ve Orman Bakanlığı. (t.y.). Su ve hayata dair. https://cdniys.tarimorman.gov.tr/api/File/GetFile/458/KonuIcerik/1313/1661/DosyaGaleri/suvehayatadair.pdf",
+    "TDH Türk Dünyası Ortak Sözlüğü. (t.y.). Suyun başı. https://turkcenindirilisi.com/sozluk/suyun-basi/",
+    "Türk Dil Kurumu. (t.y.). Taşıma su ile değirmen dönmez. Güncel Türkçe Sözlük. https://sozluk.gov.tr/?ara=ta%C5%9F%C4%B1ma+su+ile+de%C4%9Firmen+d%C3%B6nmez"
+  ]
+}
